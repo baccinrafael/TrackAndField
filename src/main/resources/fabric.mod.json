@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "trackandfield",
+	"version": "${version}",
+	"name": "TrackAndField",
+	"description": "Brazilian mod that implements track and field to minecraft!",
+	"authors": [
+		"Bacc"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/trackandfield/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.bacc.trackandfield.TrackAndField"
+		],
+		"client": [
+			"net.bacc.trackandfield.TrackAndFieldClient"
+		]
+	},
+	"mixins": [
+		"trackandfield.mixins.json",
+		{
+			"config": "trackandfield.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

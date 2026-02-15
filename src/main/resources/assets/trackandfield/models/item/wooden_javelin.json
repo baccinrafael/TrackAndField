@@ -1,0 +1,23 @@
+{
+  "parent": "minecraft:item/generated",
+  "display": {
+    "firstperson_righthand": {
+      "rotation": [-35.0, 90.0, 0.0],
+      "translation": [7.0, 10.0, -15.0],
+      "scale": [2.5, 2.5, 2.5]
+    },
+    "thirdperson_righthand": {
+      "rotation": [-25.0, 90.0, 45.0],
+      "translation": [0.0, 0.0, 0.0],
+      "scale": [1.0, 2.0, 1.5]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [-25.0, 90.0, 45.0],
+      "translation": [0.0, 0.0, 0.0],
+      "scale": [1.0, 2.0, 1.5]
+    }
+  },
+  "textures": {
+    "layer0": "trackandfield:item/wooden_javelin"
+  }
+}
