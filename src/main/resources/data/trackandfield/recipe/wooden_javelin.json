@@ -7,7 +7,7 @@
   "key": {
     "#": "minecraft:string",
     "/": "minecraft:stick",
-    "J": "trackandfield:wooden_javelin"
+    "J": "trackandfield:javelin_body"
   },
   "result": {
     "id": "trackandfield:wooden_javelin",
