@@ -1,0 +1,8 @@
+TODO:
+    - resources/assets/trackandfield/models/item/wooden_javelin.json
+        - Colocar GUI, Ground, Fixed.
+    - Adicionar o dardo base, apenas a madeira (3 madeiras diagonais)
+    - Adicionar ponta (3 materiais em L, pedra, ferro, etc.)
+    - Adicionar crafting  (dardo base, linha, ponta ou graveto)
+FIXME:
+ nada :)

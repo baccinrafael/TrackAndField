@@ -16,6 +16,8 @@ import net.minecraft.world.item.ItemStack;
 import java.util.function.Function;
 
 public class ModItems {
+    // Dardo base
+    public static final Item JAVELIN_BODY = register("javelin_body", Item::new, new Item.Properties());
     public static final Item WOODEN_JAVELIN = register("wooden_javelin", Item::new, new Item.Properties());
 
 
@@ -31,12 +33,10 @@ public class ModItems {
     }
 
 
-    public static void initialize() {
-        // nao precisa ter nada pq o chamar o metodo de uma classe, mesmo que vazio,
-        //carrega a classe inteira se ela nao foi carregada
-// Get the event for modifying entries in the ingredients group.
-// And register an event handler that adds our suspicious item to the ingredients group.
+    public static void registerModItems() {
         ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.COMBAT)
                 .register((itemGroup) -> itemGroup.accept(ModItems.WOODEN_JAVELIN));
+        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.COMBAT)
+                .register((itemGroup) -> itemGroup.accept(ModItems.JAVELIN_BODY));
     }
 }

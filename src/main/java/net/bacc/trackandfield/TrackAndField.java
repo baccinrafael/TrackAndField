@@ -15,7 +15,7 @@ public class TrackAndField implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		LOGGER.info("Hello Fabric world!");
-		ModItems.initialize(); // Faz os itens aparecerem no jogo
+		ModItems.registerModItems(); // Faz os itens aparecerem no jogo
 
 	}
 }
